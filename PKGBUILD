@@ -1,6 +1,6 @@
 pkgname=qt6-qtremoteobjects
-pkgver=6.9.2
-pkgrel=1
+pkgver=6.10.0
+pkgrel=2
 pkgdesc="Inter-process communication (IPC) module developed for Qt"
 arch=('x86_64')
 url="https://www.qt.io"
@@ -22,7 +22,7 @@ makedepends=(
     'qt6-qtdeclarative'
 )
 source=(git+https://code.qt.io/qt/${pkgname#*-}#tag=v${pkgver})
-sha256sums=(0f4aae7f24f87014c842d024c9a1332874e8267e0ff85528c3575f6a2f4915f4)
+sha256sums=(adc38b3be3a56816be0403d0a7b48dba7edde4c42b28f3745a4394b445abb1e4)
 
 build() {
     cd ${pkgname#*-}
